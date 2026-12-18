@@ -50,5 +50,24 @@ Sarala Vaani is an AI-powered multilingual document understanding assistant that
 AI-generated explanations may contain errors. Always verify important dates, eligibility and instructions with the original document or relevant official department.
 
 ## 💜 Project Goal
-
 Making important information accessible to everyone through simple explanations, multilingual support and voice assistance.
+
+## 📸 Application Screenshots
+
+### 🏠 Homepage
+![Sarala Vaani Homepage](screenshots/Homepage.png)
+
+### 📄 Document Upload
+![Document Upload](screenshots/1.Doc_Upload.png)
+
+### 📋 Document Preview
+![Document Preview](screenshots/2.Doc_Upload.png)
+
+### 🇬🇧 English Explanation
+![English Explanation](screenshots/Doc_Explanation_English.png)
+
+### 🇮🇳 Telugu Explanation
+![Telugu Explanation](screenshots/Doc_Explanation_Telugu.png)
+
+### 🔊 Voice Assistance
+![Audio Assistance](screenshots/Audio.png)
