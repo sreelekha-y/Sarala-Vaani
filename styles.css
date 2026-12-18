@@ -1,0 +1,163 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.stApp {
+    background: linear-gradient(135deg, #f8f5ff, #eef3ff);
+    font-family: 'Inter', sans-serif;
+}
+
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+#MainMenu, footer, header {
+    visibility: hidden;
+}
+
+.hero {
+    background: linear-gradient(120deg, #28145e, #6840bd, #9171e8);
+    padding: 48px 42px;
+    border-radius: 24px;
+    color: white;
+    margin-bottom: 30px;
+    box-shadow: 0 12px 35px rgba(76, 44, 145, 0.2);
+}
+
+.hero h1 {
+    color: white;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #eee7ff;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    min-height: 145px;
+    border: 1px solid #e8e0fa;
+    box-shadow: 0 5px 18px rgba(70, 45, 120, 0.06);
+}
+
+.feature-card h3 {
+    color: #45247e;
+    font-size: 19px;
+}
+
+.feature-card p {
+    color: #77718a;
+    font-size: 14px;
+}
+
+.section-title {
+    color: #352064;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.stButton > button {
+    background: linear-gradient(110deg, #7145c6, #9671e8);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 22px;
+    font-weight: 700;
+}
+
+.stButton > button:hover {
+    color: white;
+    border: 1px solid #7145c6;
+    transform: translateY(-2px);
+}
+
+/* Document Explanation Card */
+.explanation-card {
+    background: linear-gradient(135deg, #ffffff, #f5f0ff);
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #e3d8ff;
+    box-shadow: 0 5px 18px rgba(75, 45, 140, 0.10);
+    color: #30234d;
+    line-height: 1.8;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+/* Four Explanation Cards */
+.st-key-simple-card,
+.st-key-date-card,
+.st-key-details-card,
+.st-key-actions-card {
+    background: white;
+    padding: 22px;
+    margin: 16px 0;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(75, 45, 140, 0.10);
+    border: 1px solid #e3d8ff;
+    line-height: 1.8;
+}
+
+.st-key-simple-card {
+    border-left: 6px solid #8055d9;
+}
+
+.st-key-date-card {
+    border-left: 6px solid #4299e1;
+}
+
+.st-key-details-card {
+    border-left: 6px solid #8b6bd6;
+}
+
+.st-key-actions-card {
+    border-left: 6px solid #36a68a;
+}
+
+
+/* Result Success Banner */
+.result-banner {
+    background: linear-gradient(120deg, #4b238d, #8060d5, #a58be9);
+    color: white;
+    padding: 24px;
+    border-radius: 18px;
+    margin: 20px 0;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(75, 35, 141, 0.18);
+}
+
+.result-banner h2 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.result-banner p {
+    color: #f5efff;
+    margin-bottom: 0;
+}
+
+/* Audio Section Banner */
+.audio-banner {
+    background: linear-gradient(120deg, #eee7ff, #e5f1ff);
+    padding: 20px;
+    border-radius: 16px;
+    margin: 22px 0 12px;
+    border: 1px solid #d8c8ff;
+}
+
+.audio-banner h3 {
+    color: #56319c;
+    margin-bottom: 6px;
+}
+
+.audio-banner p {
+    color: #625477;
+    margin-bottom: 0;
+}
